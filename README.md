@@ -23,9 +23,62 @@ Tested against Claude without the skill across 3 real-world tasks:
 
 ## Install
 
+### Option 1 — One-line clone (recommended)
+
+Open your terminal and run:
+
 ```bash
-claude install github:Jonnycatx/apple-full-stack-genius-skill
+git clone https://github.com/Jonnycatx/apple-full-stack-genius-skill.git ~/.claude/skills/apple-full-stack-genius-skill
 ```
+
+That's it. The skill is installed and Claude Code will pick it up automatically.
+
+### Option 2 — Manual download
+
+1. Download this repo as a ZIP (green **Code** button → **Download ZIP**)
+2. Unzip it
+3. Move the folder to your skills directory:
+
+```bash
+mv apple-full-stack-genius-skill-main ~/.claude/skills/apple-full-stack-genius-skill
+```
+
+### Verify it works
+
+Start Claude Code in any project and ask it to build an iOS app. You should see it follow the skill's architecture patterns — four-tier structure, Swift 6 concurrency, Liquid Glass design, etc.
+
+## What's Inside
+
+```
+apple-full-stack-genius-skill/
+├── SKILL.md                          # Main skill file (the brain)
+├── LICENSE                           # MIT
+└── references/                       # Deep-dive guides loaded on demand
+    ├── project-structure.md          # Xcode project scaffold + naming conventions
+    ├── swiftui-patterns.md           # SwiftUI best practices + Liquid Glass
+    ├── design-intelligence.md        # Design system + accessibility + HIG
+    ├── code-audit.md                 # SwiftLint, Periphery, zero-warning protocol
+    ├── backend-vapor.md              # Vapor 4 server setup + shared models
+    ├── deployment.md                 # TestFlight, Xcode Cloud, App Store
+    ├── foundation-models.md          # On-device AI with Apple Foundation Models
+    ├── image-generation.md           # fal.ai FLUX.2 icon/splash/logo pipeline
+    └── evolution-log.md              # Self-correcting knowledge base
+```
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Language | Swift 6 (strict concurrency) |
+| UI | SwiftUI + Liquid Glass (iOS 26) |
+| Data | SwiftData + CloudKit sync |
+| Backend | Vapor 4 (Swift on server) |
+| AI | Apple Foundation Models + Core ML |
+| Image Gen | fal.ai FLUX.2 via Vapor proxy |
+| Auth | Passkeys + Sign in with Apple |
+| Payments | StoreKit 2 |
+| CI/CD | Xcode Cloud + TestFlight |
+| Quality | SwiftLint + SwiftFormat + Periphery |
 
 ## Author
 
